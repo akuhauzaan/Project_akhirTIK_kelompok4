@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dairy Optimiser | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <i class="fas fa-cow"></i> Dairy<span>Optimiser</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Beranda</a>
+            <a href="analysis.html" class="active">Analisis Data</a>
+            <a href="profile.html">Tim Kami</a>
+        </div>
+    </nav>
+
+    <div class="container" style="max-width: 1400px;">
+        <div style="text-align: center; margin-bottom: 30px;">
+            <h2 class="section-title">Dashboard Kinerja Produksi & Pakan</h2>
+            <p class="section-subtitle">Visualisasi Real-time FCR, Tren Harian, dan Komparasi Formula.</p>
+        </div>
+        
+        <div class="dashboard-wrapper">
+            <div class="dashboard-frame">
+                <iframe 
+                    title="Dairy Feed Conversion Dashboard" 
+                    src="https://app.powerbi.com/reportEmbed?reportId=e5aaaf81-fe93-4246-9472-e8df8cbd5cd0&autoAuth=true&ctid=fedd5298-8e66-45f1-b321-fd38ad0ff722" 
+                    allowFullScreen="true">
+                </iframe>
+            </div>
+        </div>
+
+        <div style="margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+            <div style="background: white; padding: 20px; border-radius: 8px; border-left: 4px solid #10b981; box-shadow: var(--shadow-soft);">
+                <h4 style="color: var(--primary-dark); margin-bottom: 10px;">🏆 Performa Terbaik</h4>
+                <p style="font-size: 0.9rem; color: var(--text-light);">Formula <strong>High Energy</strong> menghasilkan FCR terendah (0.99) pada periode Januari, menjadikannya paling efisien secara teknis.</p>
+            </div>
+            <div style="background: white; padding: 20px; border-radius: 8px; border-left: 4px solid #f59e0b; box-shadow: var(--shadow-soft);">
+                <h4 style="color: var(--primary-dark); margin-bottom: 10px;">⚠️ Area Perhatian</h4>
+                <p style="font-size: 0.9rem; color: var(--text-light);">Formula <strong>High Fiber</strong> (Februari) menyebabkan penurunan volume susu drastis, meningkatkan FCR di atas 1.2.</p>
+            </div>
+            <div style="background: white; padding: 20px; border-radius: 8px; border-left: 4px solid #3b82f6; box-shadow: var(--shadow-soft);">
+                <h4 style="color: var(--primary-dark); margin-bottom: 10px;">💡 Rekomendasi</h4>
+                <p style="font-size: 0.9rem; color: var(--text-light);">Gunakan <strong>Formula Optimised</strong> untuk keseimbangan jangka panjang antara biaya pakan dan kesehatan ternak.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Kelompok 4 - TIK Kelas K2.</p>
+    </footer>
+</body>
+</html>
